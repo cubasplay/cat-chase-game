@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egg Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Egg Puzzle</h1>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="editor-ui" style="display:none;">
+            <div class="palette">
+                <button onclick="selectTile(0)">Floor</button>
+                <button onclick="selectTile(1)">Wall</button>
+                <button onclick="selectTile(2)">Slab</button>
+                <button onclick="selectTile(3)">Player</button>
+                <button onclick="selectTile(4)">Egg</button>
+            </div>
+            <div class="controls">
+                <button onclick="exportLevel()">Export</button>
+                <button onclick="importLevel()">Import</button>
+            </div>
+        </div>
+        <button id="mode-toggle" onclick="toggleMode()">Edit Mode</button>
+        <div id="status"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

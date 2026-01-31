@@ -1,0 +1,45 @@
+body {
+    background-color: #222;
+    color: #eee;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    text-align: center;
+}
+
+canvas {
+    background-color: #333;
+    border: 2px solid #555;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #444;
+    color: white;
+    border: 1px solid #666;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+#editor-ui {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+}
+
+.palette button.active {
+    background-color: #666;
+    border-color: #888;
+}
